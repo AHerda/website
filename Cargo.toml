@@ -5,3 +5,16 @@ edition = "2024"
 
 [dependencies]
 leptos = { version = "0.8.20", features = ["csr"] }
+console_error_panic_hook = "0.1"
+wasm-bindgen = "0.2"
+js-sys = "0.3"
+gloo-timers = { version = "0.3", features = ["futures"] }
+web-sys = { version = "0.3", features = [
+    "Document",
+    "Element",
+    "IntersectionObserver",
+    "IntersectionObserverEntry",
+    "IntersectionObserverInit",
+    "NodeList",
+    "Window",
+] }

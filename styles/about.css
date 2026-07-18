@@ -1,0 +1,45 @@
+.about__grid {
+    display: grid;
+    grid-template-columns: 1.35fr 1fr;
+    gap: 52px;
+    align-items: start;
+}
+
+.about__text {
+    font: 300 21px/1.75 'Spectral', serif;
+    color: rgba(236, 231, 221, .85);
+}
+
+.about__text p {
+    margin: 0 0 18px;
+}
+
+.about__text p:last-child {
+    margin: 0;
+}
+
+.about__facts {
+    display: flex;
+    flex-direction: column;
+    gap: 1px;
+    background: rgba(236, 231, 221, .07);
+    border: 1px solid rgba(236, 231, 221, .08);
+    border-radius: 9px;
+    overflow: hidden;
+}
+
+.about__fact {
+    background: #141009;
+    padding: 15px 18px;
+    display: flex;
+    justify-content: space-between;
+    font: 500 13px 'JetBrains Mono', monospace;
+}
+
+.about__fact-label {
+    color: rgba(236, 231, 221, .5);
+}
+
+.about__fact-value {
+    color: #e0b878;
+}
