@@ -15,7 +15,7 @@ const PHRASES: [&str; 5] = [
 
 /// Types and deletes each phrase in `PHRASES`, cycling forever, mirroring the
 /// original recursive `setTimeout` typewriter loop.
-pub fn start_typewriter(set_typed: WriteSignal<String>) {
+pub fn start_typewriter(set_typed: WriteSignal<&'static str>) {
     spawn_local(async move {
         let mut phrase_idx = 0usize;
         let mut cursor: i32 = 0;
@@ -23,13 +23,13 @@ pub fn start_typewriter(set_typed: WriteSignal<String>) {
 
         loop {
             let word = PHRASES[phrase_idx];
-            let word_len = word.chars().count() as i32;
+            let word_len = word.len() as i32;
 
             if !deleting {
                 cursor += 1;
                 if cursor > word_len {
                     deleting = true;
-                    set_typed.set(word.to_string());
+                    set_typed.set(word);
                     TimeoutFuture::new(1500).await;
                     continue;
                 }
@@ -43,7 +43,7 @@ pub fn start_typewriter(set_typed: WriteSignal<String>) {
             }
 
             let visible = cursor.max(0) as usize;
-            set_typed.set(word.chars().take(visible).collect());
+            set_typed.set(&word[..visible]);
             TimeoutFuture::new(if deleting { 40 } else { 85 }).await;
         }
     });

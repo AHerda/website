@@ -1,7 +1,7 @@
 use leptos::prelude::*;
 
 #[component]
-pub fn Hero(typed: ReadSignal<String>) -> impl IntoView {
+pub fn Hero(typed: ReadSignal<&'static str>) -> impl IntoView {
     view! {
         <header id="top" class="hero">
             <div class="hero__cup">

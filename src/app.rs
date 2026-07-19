@@ -12,7 +12,7 @@ use crate::effects::{start_bottom_sentinel_observer, start_section_observer, sta
 
 #[component]
 pub fn App() -> impl IntoView {
-    let (typed, set_typed) = signal(String::new());
+    let (typed, set_typed) = signal("");
     let (active_section, set_active_section) = signal(String::new());
 
     Effect::new(move |_| {
