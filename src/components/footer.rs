@@ -4,7 +4,7 @@ use leptos::prelude::*;
 pub fn Footer() -> impl IntoView {
     view! {
         <footer class="site-footer">
-            "brewed with care · Your Name"
+            "powered by Tea and Rust · Adrian Herda"
         </footer>
     }
 }

@@ -10,16 +10,16 @@ pub fn Links() -> impl IntoView {
                 "Open to work and interesting projects. Reach me anywhere below."
             </p>
             <div class="links__row">
-                <a class="linkbtn" href="https://example.com">
+                <a class="linkbtn" href="https://github.com/AHerda">
                     "GitHub " <span class="linkbtn__arrow">"↗"</span>
                 </a>
-                <a class="linkbtn" href="https://example.com">
+                <a class="linkbtn" href="https://linkedin.com/in/adrian-herda-29b9393b4">
                     "LinkedIn " <span class="linkbtn__arrow">"↗"</span>
                 </a>
-                <a class="linkbtn" href="mailto:you@example.com">
+                <a class="linkbtn" href="mailto:adrianherda@gmail.com">
                     "Email " <span class="linkbtn__arrow">"↗"</span>
                 </a>
-                <a class="linkbtn" href="https://example.com">
+                <a class="linkbtn" href="https://github.com/AHerda/CV/blob/master/dist/resume.pdf">
                     "CV / Résumé " <span class="linkbtn__arrow">"↗"</span>
                 </a>
             </div>

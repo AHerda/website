@@ -5,19 +5,19 @@ const PROJECTS: [(&str, &str, &str, &str); 3] = [
         "Cryptography",
         "Rust",
         "A collection of cryptographic primitives and tools — finite fields, elliptic curves, Diffie–Hellman key exchange and Schnorr signatures. Built to be efficient and secure.",
-        "https://example.com",
+        "https://github.com/AHerda/Cryptography",
     ),
     (
         "Radio Traffic Analyzer",
         "C++",
         "My engineering thesis — a tool for capturing and analyzing radio traffic, developed in C++.",
-        "https://example.com",
+        "https://github.com/AHerda/sdr-analyzer",
     ),
     (
         "Compiler",
         "C++",
         "A simple compiler supporting variable declarations, arithmetic, and control structures — a study in turning syntax into behaviour.",
-        "https://example.com",
+        "https://github.com/AHerda/Kompilator",
     ),
 ];
 

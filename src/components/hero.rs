@@ -14,7 +14,7 @@ pub fn Hero(typed: ReadSignal<&'static str>) -> impl IntoView {
                 <div class="hero__handle"></div>
             </div>
             <div class="hero__kicker">"Da Hong Pao · steeping"</div>
-            <h1 class="hero__name">"Your Name"</h1>
+            <h1 class="hero__name">"Adrian Herda"</h1>
             <p class="hero__tagline">
                 "Programmer. I write careful code, drink dark oolong, and read too much fantasy."
             </p>

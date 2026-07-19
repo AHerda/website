@@ -27,7 +27,7 @@ pub fn Nav(active: ReadSignal<String>) -> impl IntoView {
 
     view! {
         <nav class="nav">
-            <a href="#top" class="nav__brand">"Your Name"</a>
+            <a href="#top" class="nav__brand">"Adrian Herda"</a>
             <div class="nav__links">
                 {items}
             </div>
