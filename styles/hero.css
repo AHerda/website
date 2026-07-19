@@ -13,81 +13,62 @@
 .hero__cup {
     position: relative;
     width: 120px;
-    height: 96px;
+    height: 104px;
     margin-bottom: 36px;
     animation: fadeup .8s ease both;
 }
 
-.hero__steam {
+.hero__cup-svg {
     position: absolute;
-    width: 8px;
-    height: 40px;
-    background: linear-gradient(#c98a3f, transparent);
-    border-radius: 8px;
-    filter: blur(4px);
+    inset: 0;
+    overflow: visible;
 }
 
-.hero__steam--1 {
-    left: 34px;
-    top: -6px;
+.hero__steam-path {
+    fill: none;
+    stroke: #c98a3f;
+    stroke-width: 3;
+    stroke-linecap: round;
+    opacity: 0;
+    filter: blur(1.5px);
+    transform-box: fill-box;
+    transform-origin: center;
+}
+
+.hero__steam-path--1 {
     animation: steam1 3.6s ease-in-out infinite;
 }
 
-.hero__steam--2 {
-    left: 54px;
-    top: -12px;
-    height: 48px;
-    background: linear-gradient(#e0b878, transparent);
+.hero__steam-path--2 {
+    stroke: #e0b878;
+    stroke-width: 3.5;
     animation: steam2 4.4s ease-in-out .8s infinite;
 }
 
-.hero__steam--3 {
-    left: 74px;
-    top: -6px;
+.hero__steam-path--3 {
     animation: steam1 4s ease-in-out 1.6s infinite;
 }
 
+.hero__handle {
+    fill: none;
+    stroke: rgba(201, 138, 63, .5);
+    stroke-width: 3;
+}
+
 .hero__cup-body {
-    position: absolute;
-    bottom: 0;
-    left: 8px;
-    width: 96px;
-    height: 60px;
-    background: linear-gradient(180deg, #2a2019, #171210);
-    border: 1.5px solid rgba(201, 138, 63, .5);
-    border-radius: 4px 4px 10px 10px;
+    fill: url(#cupBody);
+    stroke: rgba(201, 138, 63, .5);
+    stroke-width: 1.5;
 }
 
 .hero__cup-rim {
-    position: absolute;
-    bottom: 53px;
-    left: 8px;
-    width: 96px;
-    height: 14px;
-    background: linear-gradient(180deg, #3a2a1c, #241811);
-    border: 1.5px solid rgba(201, 138, 63, .5);
-    border-radius: 50%;
+    fill: url(#cupRim);
+    stroke: rgba(201, 138, 63, .5);
+    stroke-width: 1.5;
 }
 
 .hero__cup-surface {
-    position: absolute;
-    bottom: 55px;
-    left: 16px;
-    width: 80px;
-    height: 10px;
-    background: #4a2f1c;
-    border-radius: 50%;
-    box-shadow: inset 0 3px 6px rgba(0, 0, 0, .6);
-}
-
-.hero__handle {
-    position: absolute;
-    bottom: 10px;
-    right: -14px;
-    width: 26px;
-    height: 26px;
-    border: 3px solid rgba(201, 138, 63, .5);
-    border-radius: 50%;
+    fill: url(#liquid);
 }
 
 .hero__kicker {
