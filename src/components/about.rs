@@ -1,7 +1,7 @@
 use leptos::prelude::*;
 
 const FACTS: [(&str, &str); 5] = [
-    ("tea", "Da Hong Pao"),
+    ("fav tea", "Da Hong Pao"),
     ("reading", "Vance · King"),
     ("sport", "hoops · kite"),
     ("langs", "Rust · C++"),
