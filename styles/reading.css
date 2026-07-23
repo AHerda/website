@@ -1,5 +1,5 @@
 .reading__intro {
-    font: 300 21px/1.6 'Spectral', serif;
+    font: 300 var(--fs-section-lead)/1.6 'Spectral', serif;
     margin: 0 0 40px;
     color: rgba(236, 231, 221, .75);
     max-width: 560px;

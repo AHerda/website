@@ -13,7 +13,7 @@
 }
 
 .nav__brand {
-    font: 600 clamp(13px, 3.5vw, 15px) 'Spectral', serif;
+    font: 600 var(--fs-brand) 'Spectral', serif;
     color: #ece7dd;
     letter-spacing: .02em;
 }
@@ -22,7 +22,7 @@
     display: flex;
     flex-wrap: wrap;
     gap: clamp(8px, 2.5vw, 26px);
-    font: 500 clamp(10px, 2.5vw, 13px) 'JetBrains Mono', monospace;
+    font: 500 var(--fs-label) 'JetBrains Mono', monospace;
 }
 
 .navlink {

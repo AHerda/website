@@ -32,7 +32,7 @@
 }
 
 .proj__title {
-    font: 500 clamp(18px, 4vw, 24px) 'Spectral', serif;
+    font: 500 var(--fs-card-title) 'Spectral', serif;
     margin: 0;
     color: #ece7dd;
 }
@@ -44,7 +44,7 @@
 }
 
 .proj__tag {
-    font: 500 11px 'JetBrains Mono', monospace;
+    font: 500 var(--fs-label) 'JetBrains Mono', monospace;
     color: #c98a3f;
     border: 1px solid rgba(201, 138, 63, .35);
     padding: 3px 8px;
@@ -61,7 +61,7 @@
 
 .proj__desc {
     margin: 12px 0 0;
-    font: 400 15px/1.6 'Instrument Sans', sans-serif;
+    font: 400 var(--fs-body)/1.6 'Instrument Sans', sans-serif;
     color: rgba(236, 231, 221, .6);
     max-width: 640px;
 }

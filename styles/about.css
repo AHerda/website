@@ -7,7 +7,7 @@
 
 .about__text {
     flex: 1.35 1 320px;
-    font: 300 clamp(16px, 3vw, 21px)/1.75 'Spectral', serif;
+    font: 300 var(--fs-section-lead)/1.75 'Spectral', serif;
     color: rgba(236, 231, 221, .85);
 }
 
@@ -35,7 +35,7 @@
     padding: 15px 18px;
     display: flex;
     justify-content: space-between;
-    font: 500 13px 'JetBrains Mono', monospace;
+    font: 500 var(--fs-label) 'JetBrains Mono', monospace;
 }
 
 .about__fact-label {

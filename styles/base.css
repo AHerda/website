@@ -1,3 +1,16 @@
+:root {
+    --fs-eyebrow: clamp(9px, 2.2vw, 11px);
+    --fs-label: clamp(10px, 2.2vw, 13px);
+    --fs-button: clamp(12px, 2.5vw, 14px);
+    --fs-brand: clamp(13px, 3.5vw, 15px);
+    --fs-body: clamp(14px, 2vw, 15px);
+    --fs-section-lead: clamp(16px, 3vw, 21px);
+    --fs-hero-lead: clamp(15px, 4vw, 22px);
+    --fs-card-title: clamp(18px, 4vw, 24px);
+    --fs-headline: clamp(30px, 7vw, 42px);
+    --fs-display: clamp(36px, 11vw, 72px);
+}
+
 html {
     scroll-behavior: smooth;
 }
@@ -62,7 +75,7 @@ a:hover {
 }
 
 .eyebrow {
-    font: 500 11px 'JetBrains Mono', monospace;
+    font: 500 var(--fs-eyebrow) 'JetBrains Mono', monospace;
     letter-spacing: .3em;
     text-transform: uppercase;
     color: #c98a3f;

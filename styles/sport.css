@@ -24,12 +24,12 @@
 }
 
 .tile__title {
-    font: 500 22px 'Spectral', serif;
+    font: 500 var(--fs-card-title) 'Spectral', serif;
     margin: 0 0 8px;
 }
 
 .tile__desc {
     margin: 0;
-    font: 400 15px/1.6 'Instrument Sans', sans-serif;
+    font: 400 var(--fs-body)/1.6 'Instrument Sans', sans-serif;
     color: rgba(236, 231, 221, .6);
 }

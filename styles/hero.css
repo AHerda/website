@@ -73,7 +73,7 @@
 }
 
 .hero__kicker {
-    font: 500 clamp(9px, 2.2vw, 11px) 'JetBrains Mono', monospace;
+    font: 500 var(--fs-eyebrow) 'JetBrains Mono', monospace;
     letter-spacing: .32em;
     text-transform: uppercase;
     color: #c98a3f;
@@ -82,14 +82,14 @@
 }
 
 .hero__name {
-    font: 400 clamp(36px, 11vw, 72px)/1 'Spectral', serif;
+    font: 400 var(--fs-display)/1 'Spectral', serif;
     margin: 0 0 18px;
     letter-spacing: -.015em;
     animation: fadeup .8s ease .1s both;
 }
 
 .hero__tagline {
-    font: 300 clamp(15px, 4vw, 22px)/1.5 'Spectral', serif;
+    font: 300 var(--fs-hero-lead)/1.5 'Spectral', serif;
     margin: 0;
     max-width: 460px;
     color: rgba(236, 231, 221, .72);
@@ -98,7 +98,7 @@
 
 .hero__typed-row {
     margin-top: 26px;
-    font: 500 clamp(12px, 3vw, 15px) 'JetBrains Mono', monospace;
+    font: 500 var(--fs-label) 'JetBrains Mono', monospace;
     color: rgba(236, 231, 221, .55);
     animation: fadeup .8s ease .26s both;
 }
