@@ -1,11 +1,12 @@
 .sport__grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
+    display: flex;
+    flex-wrap: wrap;
     gap: 16px;
 }
 
 .tile {
-    padding: 34px 30px;
+    flex: 1 1 240px;
+    padding: clamp(20px, 5vw, 34px) clamp(18px, 4vw, 30px);
     background: #100d0a;
     border: 1px solid rgba(236, 231, 221, .08);
     border-radius: 12px;

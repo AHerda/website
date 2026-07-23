@@ -25,7 +25,7 @@ index.html              Trunk entry point, font links
 
 ## Commands
 
-```
+```bash
 trunk serve     # dev server with hot reload
 trunk build     # production build to dist/
 ```

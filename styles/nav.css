@@ -3,24 +3,26 @@
     top: 0;
     z-index: 50;
     display: flex;
+    flex-wrap: wrap;
     align-items: center;
     justify-content: space-between;
-    padding: 16px 40px;
+    padding: clamp(10px, 3vw, 16px) clamp(14px, 5vw, 40px);
     background: rgba(14, 12, 10, .72);
     backdrop-filter: blur(12px);
     border-bottom: 1px solid rgba(236, 231, 221, .07);
 }
 
 .nav__brand {
-    font: 600 15px 'Spectral', serif;
+    font: 600 clamp(13px, 3.5vw, 15px) 'Spectral', serif;
     color: #ece7dd;
     letter-spacing: .02em;
 }
 
 .nav__links {
     display: flex;
-    gap: 26px;
-    font: 500 13px 'JetBrains Mono', monospace;
+    flex-wrap: wrap;
+    gap: clamp(8px, 2.5vw, 26px);
+    font: 500 clamp(10px, 2.5vw, 13px) 'JetBrains Mono', monospace;
 }
 
 .navlink {

@@ -1,12 +1,13 @@
 .about__grid {
-    display: grid;
-    grid-template-columns: 1.35fr 1fr;
-    gap: 52px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: clamp(28px, 5vw, 52px);
     align-items: start;
 }
 
 .about__text {
-    font: 300 21px/1.75 'Spectral', serif;
+    flex: 1.35 1 320px;
+    font: 300 clamp(16px, 3vw, 21px)/1.75 'Spectral', serif;
     color: rgba(236, 231, 221, .85);
 }
 
@@ -19,6 +20,7 @@
 }
 
 .about__facts {
+    flex: 1 1 240px;
     display: flex;
     flex-direction: column;
     gap: 1px;
